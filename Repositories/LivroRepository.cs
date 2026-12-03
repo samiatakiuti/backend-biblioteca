@@ -25,7 +25,7 @@ public class LivroRepository
                 id_livro,
                 titulo,
                 autor,
-                editora,
+                editora
                 ano_publicacao,
                 isbn,
                 quantidade_total,
